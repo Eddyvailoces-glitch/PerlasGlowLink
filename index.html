@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perlas Glow Aesthetic — Kosmetikstudio in Mainz</title>
+<meta name="description" content="Kosmetikstudio in Mainz: Gesichtsbehandlungen, Microneedling, Peelings, Endospheres, dauerhafte Haarentfernung mit Diodenlaser, Wimpern und Permanent Make-up. Korbgasse 3, 55116 Mainz.">
+<style>
+@font-face{
+  font-family:'Italiana';font-style:normal;font-weight:400;font-display:swap;
+  src:url('fonts/italiana-400.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Karla';font-style:normal;font-weight:300;font-display:swap;
+  src:url('fonts/karla-300.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Karla';font-style:normal;font-weight:400;font-display:swap;
+  src:url('fonts/karla-400.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Karla';font-style:normal;font-weight:500;font-display:swap;
+  src:url('fonts/karla-500.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Karla';font-style:normal;font-weight:600;font-display:swap;
+  src:url('fonts/karla-600.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Karla';font-style:italic;font-weight:400;font-display:swap;
+  src:url('fonts/karla-400italic.woff2') format('woff2');
+}
+:root{
+  --cream:#FBF6F1;
+  --pearl:#F6E8EE;
+  --magenta:#B4144F;
+  --magenta-deep:#7C0E37;
+  --rose:#E4A6BF;
+  --ink:#2A1A22;
+  --ink-soft:#6B5560;
+  --line:#E7D6DC;
+  --nacre-a:#FBE4EE;
+  --nacre-b:#EDE3F7;
+  --nacre-c:#DFF1EC;
+  --nacre-d:#FDEEDF;
+  --display:'Italiana',Georgia,serif;
+  --body:'Karla',system-ui,-apple-system,sans-serif;
+  --wrap:1120px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+  background:var(--cream);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:16.5px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+
+/* ---------- shared type ---------- */
+.eyebrow{
+  font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;
+  font-weight:600;color:var(--magenta);
+}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08}
+h2{font-size:clamp(2rem,4.6vw,3rem);letter-spacing:.02em}
+h3{font-size:1.55rem;letter-spacing:.03em}
+p{max-width:62ch}
+
+/* ---------- pearl mark ---------- */
+.mark{width:88px;height:88px;display:block;margin:0 auto}
+.mark circle,.mark path,.mark line{
+  fill:none;stroke:#C2185B;stroke-width:1.6;
+  stroke-linecap:round;stroke-linejoin:round;
+}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,246,241,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:28px;height:64px}
+.bar .brand{
+  font-family:var(--display);font-size:1.25rem;letter-spacing:.22em;
+  color:var(--magenta);text-decoration:none;white-space:nowrap;
+}
+nav{margin-left:auto;display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{
+  font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-soft);text-decoration:none;white-space:nowrap;
+  padding:4px 0;border-bottom:1px solid transparent;
+}
+nav a:hover,nav a:focus-visible{color:var(--magenta);border-color:var(--magenta)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:88px 0 96px;text-align:center}
+.hero::before{
+  content:"";position:absolute;inset:-30% -10% auto -10%;height:150%;
+  background:
+    radial-gradient(46% 40% at 22% 28%,var(--nacre-a) 0%,transparent 62%),
+    radial-gradient(40% 42% at 78% 22%,var(--nacre-b) 0%,transparent 60%),
+    radial-gradient(48% 46% at 62% 78%,var(--nacre-c) 0%,transparent 62%),
+    radial-gradient(44% 40% at 18% 82%,var(--nacre-d) 0%,transparent 60%);
+  filter:blur(18px);
+  animation:drift 26s ease-in-out infinite alternate;
+}
+@keyframes drift{
+  from{transform:translate3d(0,0,0) scale(1)}
+  to{transform:translate3d(-3%,2%,0) scale(1.08)}
+}
+.hero > *{position:relative}
+.hero h1{
+  font-size:clamp(2.9rem,9vw,5.4rem);letter-spacing:.14em;
+  margin:22px 0 4px;color:var(--magenta-deep);
+}
+.hero .sub{
+  font-family:var(--display);font-size:clamp(1rem,2.4vw,1.35rem);
+  letter-spacing:.42em;text-transform:uppercase;color:var(--magenta);
+}
+.hero .lede{margin:26px auto 0;max-width:48ch;color:var(--ink-soft);font-size:1.05rem}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.pill{
+  font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+  border:1px solid var(--line);background:rgba(255,255,255,.6);
+  border-radius:999px;padding:7px 15px;color:var(--ink-soft);
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:36px}
+.btn{
+  display:inline-block;text-decoration:none;font-size:.82rem;
+  letter-spacing:.16em;text-transform:uppercase;font-weight:600;
+  padding:15px 30px;border-radius:2px;transition:.2s;
+}
+.btn-solid{background:var(--magenta);color:#fff}
+.btn-solid:hover{background:var(--magenta-deep)}
+.btn-ghost{border:1px solid var(--magenta);color:var(--magenta)}
+.btn-ghost:hover{background:var(--magenta);color:#fff}
+.hours-line{margin-top:30px;font-size:.85rem;letter-spacing:.1em;color:var(--ink-soft)}
+
+/* ---------- sections ---------- */
+section{padding:76px 0}
+.section-head{text-align:center;margin-bottom:52px}
+.section-head h2{margin-top:12px;color:var(--magenta-deep)}
+.section-head p{margin:16px auto 0;color:var(--ink-soft)}
+.rule{
+  width:52px;height:1px;background:var(--rose);margin:22px auto 0;position:relative;
+}
+.rule::after{
+  content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;
+  border-radius:50%;background:var(--rose);transform:translate(-50%,-50%);
+}
+
+/* ---------- treatment menu ---------- */
+.menu-block{margin-bottom:62px}
+.menu-block > h3{
+  color:var(--magenta-deep);padding-bottom:12px;
+  border-bottom:1px solid var(--line);margin-bottom:8px;
+}
+.block-note{
+  font-size:.86rem;color:var(--ink-soft);font-style:italic;
+  margin:14px 0 20px;max-width:70ch;
+}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:0 56px}
+
+.item{padding:16px 0;border-bottom:1px dotted var(--line)}
+.item-top{display:flex;align-items:baseline;gap:10px}
+.item-name{font-weight:600;font-size:1.02rem;letter-spacing:.01em}
+.leader{flex:1;border-bottom:1px dotted var(--rose);transform:translateY(-4px)}
+.item-price{
+  font-weight:600;color:var(--magenta);white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.item-meta{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-top:3px}
+.item-desc{font-size:.9rem;color:var(--ink-soft);margin-top:8px;max-width:52ch}
+.item-desc b{color:var(--ink);font-weight:600}
+
+/* two-price rows (Wimpern, PMU) */
+.dual-head{
+  display:flex;gap:10px;justify-content:flex-end;
+  font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-soft);padding:10px 0;border-bottom:1px solid var(--line);
+}
+.dual-head span{width:132px;text-align:right;white-space:nowrap}
+.dual{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px dotted var(--line)}
+.dual .item-name{flex:1 1 auto}
+.dual .price-col{width:132px;flex:0 0 132px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.dual .p1{color:var(--magenta)}
+.dual .p2{color:var(--ink-soft)}
+
+@media (max-width:480px){
+  .dual-head span{width:92px;font-size:.6rem;letter-spacing:0}
+  .dual .price-col{width:92px;flex:0 0 92px}
+}
+
+/* zone chips */
+.zones{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.zone{
+  font-size:.76rem;color:var(--ink-soft);background:var(--pearl);
+  border-radius:999px;padding:5px 12px;
+}
+
+/* package cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:3px;
+  padding:22px;transition:.2s;
+}
+.card:hover{border-color:var(--rose);transform:translateY(-2px)}
+.card .k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+.card .v{font-family:var(--display);font-size:2rem;color:var(--magenta);margin-top:6px}
+.card .d{font-size:.85rem;color:var(--ink-soft);margin-top:8px}
+
+/* ---------- student offer ---------- */
+.offer{background:linear-gradient(120deg,var(--nacre-a),var(--nacre-b) 55%,var(--nacre-c))}
+.offer-inner{
+  background:rgba(255,255,255,.72);border:1px solid var(--rose);
+  padding:48px 36px;text-align:center;border-radius:3px;
+}
+.offer h2{color:var(--magenta-deep);margin:10px 0 16px}
+.offer .fine{font-size:.85rem;color:var(--ink-soft);margin:18px auto 0}
+
+/* ---------- about / reviews ---------- */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.photo{
+  width:100%;aspect-ratio:4/5;object-fit:cover;
+  background:var(--pearl);border:1px solid var(--line);border-radius:3px;
+  display:block;
+}
+.about h3{
+  font-family:var(--display);font-weight:400;font-size:1.3rem;
+  letter-spacing:.02em;color:var(--magenta-deep);margin:34px 0 4px;
+}
+.about .ai-note{
+  font-size:.85rem;color:var(--ink-soft);font-style:italic;
+  margin-top:28px;padding-top:20px;border-top:1px solid var(--line);max-width:52ch;
+}
+@media (min-width:821px){
+  .about .photo{position:sticky;top:100px}
+}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.quote{background:#fff;border:1px solid var(--line);padding:28px;border-radius:3px}
+.quote .stars{color:var(--magenta);letter-spacing:.2em;font-size:.9rem;margin-bottom:14px}
+.quote p{font-style:italic;color:var(--ink-soft)}
+.quote .who{margin-top:14px;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--magenta)}
+
+/* ---------- contact ---------- */
+.contact{background:var(--pearl)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.contact h2{color:var(--magenta-deep)}
+.info{margin-top:28px;display:grid;gap:18px}
+.info div{border-bottom:1px solid var(--line);padding-bottom:16px}
+.info .k{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--magenta)}
+.info a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rose)}
+.info a:hover{color:var(--magenta)}
+.map{width:100%;height:100%;min-height:340px;border:1px solid var(--line);filter:grayscale(.35)}
+.map-shell{
+  width:100%;min-height:340px;height:100%;border:1px solid var(--line);
+  background:var(--pearl);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;
+  padding:32px;gap:14px;
+}
+.map-shell .addr{font-family:var(--display);font-size:1.15rem;letter-spacing:.03em;color:var(--magenta-deep)}
+.map-shell .note{font-size:.8rem;color:var(--ink-soft);max-width:34ch}
+.map-shell .maplink{font-size:.78rem;color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+.map-shell .maplink:hover{color:var(--magenta)}
+
+/* ---------- footer ---------- */
+footer{padding:44px 0;border-top:1px solid var(--line);text-align:center}
+footer .links{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+footer a{color:var(--ink-soft);text-decoration:none;font-size:.82rem}
+footer a:hover{color:var(--magenta)}
+footer small{color:var(--ink-soft);font-size:.76rem}
+.legal{font-size:.72rem;color:var(--ink-soft);max-width:70ch;margin:18px auto 0;line-height:1.6}
+.social{display:flex;gap:14px;justify-content:center;margin-bottom:20px}
+.social a{
+  display:flex;align-items:center;justify-content:center;width:36px;height:36px;
+  border-radius:50%;border:1px solid var(--line);color:var(--magenta);
+  transition:.2s;
+}
+.social a:hover{background:var(--magenta);border-color:var(--magenta);color:#fff}
+.social svg{width:17px;height:17px;fill:currentColor}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+:focus-visible{outline:2px solid var(--magenta);outline-offset:3px}
+
+@media (max-width:820px){
+  .about,.contact-grid{grid-template-columns:1fr;gap:32px}
+  .grid2{gap:0}
+  section{padding:56px 0}
+  .bar{height:58px;gap:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">PERLAS GLOW</a>
+    <nav aria-label="Behandlungen">
+      <a href="#gesicht">Gesicht</a>
+      <a href="#microneedling">Microneedling</a>
+      <a href="#koerper">Körper</a>
+      <a href="#laser">Laser</a>
+      <a href="#augen">Wimpern &amp; PMU</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <svg class="mark" viewBox="0 0 100 100" role="img" aria-label="Perlas Glow Aesthetic Logo: Muschel mit Perle">
+      <circle cx="50" cy="44" r="8"/>
+      <path d="M23.51 67.91 Q19.14 59.83 28.24 61.35 Q26.22 52.36 34.55 56.28 Q35 47.09 41.98 53.09 Q44.87 44.35 50 52 Q55.13 44.35 58.02 53.09 Q65 47.09 65.45 56.28 Q73.78 52.36 71.76 61.35 Q80.86 59.83 76.49 67.91 L50 82 Z"/>
+      <line x1="50" y1="82" x2="41.98" y2="53.09"/>
+      <line x1="50" y1="82" x2="34.55" y2="56.28"/>
+      <line x1="50" y1="82" x2="28.24" y2="61.35"/>
+      <line x1="50" y1="82" x2="50" y2="52"/>
+      <line x1="50" y1="82" x2="58.02" y2="53.09"/>
+      <line x1="50" y1="82" x2="65.45" y2="56.28"/>
+      <line x1="50" y1="82" x2="71.76" y2="61.35"/>
+    </svg>
+    <h1>PERLAS GLOW</h1>
+    <div class="sub">Aesthetic</div>
+    <p class="lede">Kosmetikstudio in der Mainzer Altstadt. Wir nehmen uns Zeit für Ihre Haut — mit KI-gestützter Hautanalyse vor jeder Behandlung.</p>
+    <div class="pills">
+      <span class="pill">KI-Hautanalyse</span>
+      <span class="pill">Microneedling</span>
+      <span class="pill">Diodenlaser</span>
+      <span class="pill">Endospheres®</span>
+      <span class="pill">Permanent Make-up</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-solid" href="https://wa.me/4917622858119" target="_blank" rel="noopener">Termin vereinbaren</a>
+      <a class="btn btn-ghost" href="#gesicht">Behandlungen ansehen</a>
+    </div>
+    <p class="hours-line">Montag bis Samstag, 09:00–19:00 Uhr &nbsp;·&nbsp; Korbgasse 3, 55116 Mainz</p>
+  </div>
+</div>
+
+<!-- ============ GESICHT ============ -->
+<section id="gesicht" class="reveal">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Behandlungen</div>
+      <h2>Gesicht</h2>
+      <div class="rule"></div>
+      <p>Von der klassischen Reinigung bis zum medizinisch orientierten Peeling. Jede Behandlung beginnt mit einer Analyse Ihres Hautbilds.</p>
+    </div>
+
+    <div class="menu-block">
+      <h3>Gesichtsbehandlungen</h3>
+      <div class="grid2">
+        <div class="item"><div class="item-top"><span class="item-name">Classic Facial</span><span class="leader"></span><span class="item-price">60 €</span></div><div class="item-meta">60 Min.</div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Tiefenreinigung</span><span class="leader"></span><span class="item-price">69 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Anti-Aging Facial</span><span class="leader"></span><span class="item-price">79 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Facial für unreine Haut</span><span class="leader"></span><span class="item-price">79 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Mikrodermabrasion</span><span class="leader"></span><span class="item-price">89 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Dermaplaning</span><span class="leader"></span><span class="item-price">89 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Aqua Facial Classic</span><span class="leader"></span><span class="item-price">89 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Zusatz: Hals &amp; Dekolleté</span><span class="leader"></span><span class="item-price">ab 45 €</span></div></div>
+      </div>
+    </div>
+
+    <div class="menu-block">
+      <h3>Peelings &amp; Tiefenreinigung</h3>
+      <p class="block-note">Alle Peelings dauern 90 Minuten und enthalten: Tiefenreinigung oder Facial für unreine Haut · KI-gestützte Hautanalyse · beruhigende Maske · Abschlusspflege · PDT-Lichtanwendung.</p>
+      <div class="grid2">
+        <div class="item">
+          <div class="item-top"><span class="item-name">Enzympeeling</span><span class="leader"></span><span class="item-price">145 €</span></div>
+          <div class="item-meta">90 Min.</div>
+          <p class="item-desc"><b>Für</b> empfindliche Haut und Rötungen. Pflanzliche Enzyme lösen Hautschüppchen besonders sanft. <b>Ergebnis:</b> feiner Oberflächen-Glow, keine Ausfallzeit.</p>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">Salicylsäure-Peeling (BHA)</span><span class="leader"></span><span class="item-price">120 €</span></div>
+          <div class="item-meta">90 Min.</div>
+          <p class="item-desc"><b>Für</b> ölige Haut, Unreinheiten und Mitesser. Die fettlösliche Säure reinigt die Poren in der Tiefe. <b>Ergebnis:</b> beruhigtes Hautbild, leichtes Schälen möglich.</p>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">BioRePeel®</span><span class="leader"></span><span class="item-price">160 €</span></div>
+          <div class="item-meta">90 Min.</div>
+          <p class="item-desc"><b>Für</b> Fältchen, Narbenbild und Pigmentflecken. Kombination aus TCA-Säure und Vitaminen. <b>Ergebnis:</b> sichtbare Zellerneuerung und sofortiger Glow.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MICRONEEDLING ============ -->
+<section id="microneedling" class="reveal" style="background:var(--pearl)">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Innovativ &amp; nadelfrei</div>
+      <h2>Microneedling &amp; Mesotherapie</h2>
+      <div class="rule"></div>
+      <p>Wirkstoffe dort, wo sie wirken sollen. In jeder Behandlung enthalten: Tiefenreinigung oder Facial für unreine Haut · KI-Hautanalyse · beruhigende Maske · Abschlusspflege · PDT.</p>
+    </div>
+
+    <div class="grid2">
+      <div class="item">
+        <div class="item-top"><span class="item-name">Classic — Hyaluronsäure</span><span class="leader"></span><span class="item-price">155 €</span></div>
+        <p class="item-desc"><b>Für</b> trockene Haut und feine Linien. Intensive Feuchtigkeit. <b>Ergebnis:</b> glatte, strahlende Haut.</p>
+      </div>
+      <div class="item">
+        <div class="item-top"><span class="item-name">Glow — Vitamin C + Hyaluron</span><span class="leader"></span><span class="item-price">155 €</span></div>
+        <p class="item-desc"><b>Für</b> fahlen Teint und Pigmentflecken. Wirkt aufhellend. <b>Ergebnis:</b> frischer Glow.</p>
+      </div>
+      <div class="item">
+        <div class="item-top"><span class="item-name">Pigment Correct — Tranexamsäure + Vitamin C</span><span class="leader"></span><span class="item-price">155 €</span></div>
+        <p class="item-desc"><b>Für</b> Pigmentflecken und Melasma. Mildert Verfärbungen. <b>Ergebnis:</b> ebenmäßiger Teint.</p>
+      </div>
+      <div class="item">
+        <div class="item-top"><span class="item-name">Anti-Aging — Peptide + Hyaluron</span><span class="leader"></span><span class="item-price">175 €</span></div>
+        <p class="item-desc"><b>Für</b> Fältchen und reife Haut. Unterstützt die Kollagenbildung. <b>Ergebnis:</b> straffere Haut.</p>
+      </div>
+      <div class="item">
+        <div class="item-top"><span class="item-name">Acne Repair — Niacinamid + Hyaluron</span><span class="leader"></span><span class="item-price">185 €</span></div>
+        <p class="item-desc"><b>Für</b> unreine Haut und große Poren. Beruhigt sichtbar. <b>Ergebnis:</b> klareres Hautbild.</p>
+      </div>
+      <div class="item">
+        <div class="item-top"><span class="item-name">Salmon DNA (PDRN)</span><span class="leader"></span><span class="item-price">190 €</span></div>
+        <p class="item-desc"><b>Für</b> müde, reife Haut. Unterstützt die Hauterneuerung. <b>Ergebnis:</b> mehr Elastizität.</p>
+      </div>
+      <div class="item">
+        <div class="item-top"><span class="item-name">Exosome Premium</span><span class="leader"></span><span class="item-price">220 €</span></div>
+        <p class="item-desc"><b>Für</b> Fältchen und Narbenbild. Intensive Pflegeformel. <b>Ergebnis:</b> glatte, straffe Haut.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KÖRPER ============ -->
+<section id="koerper" class="reveal">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Körper</div>
+      <h2>Rücken, Kontur &amp; Waxing</h2>
+      <div class="rule"></div>
+    </div>
+
+    <div class="menu-block">
+      <h3>Rückenbehandlungen</h3>
+      <p class="block-note">Tiefenreinigung für den Rücken — bei Unreinheiten und unreiner Haut am Rücken.</p>
+      <div class="grid2">
+        <div class="item"><div class="item-top"><span class="item-name">Rücken-Facial Classic</span><span class="leader"></span><span class="item-price">145 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Rücken-Facial</span><span class="leader"></span><span class="item-price">180 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Rücken-Facial mit Peeling</span><span class="leader"></span><span class="item-price">180 €</span></div></div>
+      </div>
+    </div>
+
+    <div class="menu-block">
+      <h3>Endospheres® Therapie</h3>
+      <div class="grid2">
+        <div class="item">
+          <div class="item-top"><span class="item-name">Body Sculpt Starter</span><span class="leader"></span><span class="item-price">236 €</span></div>
+          <p class="item-desc"><b>Zonen:</b> Bauch, Hüften, Oberschenkel. <b>Ergebnis:</b> straffere Haut.</p>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">Lower Body Shaper</span><span class="leader"></span><span class="item-price">280 €</span></div>
+          <p class="item-desc"><b>Zonen:</b> Bauch, Hüften, Gesäß, Beine. <b>Ergebnis:</b> definiertere Konturen.</p>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">Hourglass Contour</span><span class="leader"></span><span class="item-price">295 €</span></div>
+          <p class="item-desc"><b>Zonen:</b> Taille, Bauch, Hüften. <b>Ergebnis:</b> schlankere Silhouette.</p>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">Back &amp; Bra Line</span><span class="leader"></span><span class="item-price">265 €</span></div>
+          <p class="item-desc"><b>Zonen:</b> Rücken und BH-Zone. <b>Ergebnis:</b> glattere Rückenpartie.</p>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">Mini Face &amp; Jawline</span><span class="leader"></span><span class="item-price">189 €</span></div>
+          <p class="item-desc"><b>Zonen:</b> Gesicht und Kinnlinie. <b>Ergebnis:</b> definierte Jawline, straffere Haut.</p>
+        </div>
+      </div>
+
+      <p class="block-note" style="margin-top:34px">Einzelzonen — auch einzeln buchbar:</p>
+      <div class="grid2">
+        <div class="item"><div class="item-top"><span class="item-name">Bauch</span><span class="leader"></span><span class="item-price">120 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Gesäß</span><span class="leader"></span><span class="item-price">135 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Hüfte</span><span class="leader"></span><span class="item-price">135 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Oberarme</span><span class="leader"></span><span class="item-price">119 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Hüftspeck</span><span class="leader"></span><span class="item-price">135 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Oberer Rücken</span><span class="leader"></span><span class="item-price">120 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Innenschenkel</span><span class="leader"></span><span class="item-price">140 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Unterer Rücken</span><span class="leader"></span><span class="item-price">126 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Außenschenkel</span><span class="leader"></span><span class="item-price">119 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Doppelkinn</span><span class="leader"></span><span class="item-price">90 €</span></div></div>
+      </div>
+    </div>
+
+    <div class="menu-block">
+      <h3>Waxing</h3>
+      <div class="grid2">
+        <div class="item">
+          <div class="item-top"><span class="item-name">Kleine Zonen</span><span class="leader"></span><span class="item-price">10 €</span></div>
+          <div class="zones"><span class="zone">Oberlippe</span><span class="zone">Unterlippe</span></div>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">Mittlere Zonen</span><span class="leader"></span><span class="item-price">35 €</span></div>
+          <div class="zones"><span class="zone">Achseln</span><span class="zone">Arme komplett</span><span class="zone">Oberschenkel</span></div>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">Große Zonen</span><span class="leader"></span><span class="item-price">50 €</span></div>
+          <div class="zones"><span class="zone">Gesicht komplett</span><span class="zone">Rücken</span><span class="zone">Gesäß</span></div>
+        </div>
+        <div class="item">
+          <div class="item-top"><span class="item-name">XL-Zonen</span><span class="leader"></span><span class="item-price">60 €</span></div>
+          <div class="zones"><span class="zone">Beine komplett</span><span class="zone">Schultern</span><span class="zone">Rücken komplett</span><span class="zone">Intimbereich</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LASER ============ -->
+<section id="laser" class="reveal" style="background:var(--pearl)">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Dauerhafte Haarentfernung</div>
+      <h2>KI-Diodenlaser</h2>
+      <div class="rule"></div>
+      <p>4-Wellen-Diodenlaser-Technologie mit 755 nm, 808 nm, 940 nm und 1064 nm. Geeignet für alle Hauttypen — präzise, effektiv und nahezu schmerzfrei.</p>
+      <p style="margin:14px auto 0;font-size:.85rem">Die Anwendung erfolgt durch Personal mit Fachkundenachweis nach der Verordnung zum Schutz vor schädlichen Wirkungen nichtionisierender Strahlung (NiSV).</p>
+    </div>
+
+    <div class="dual-head"><span style="flex:1"></span><span>Frau</span><span>Mann</span></div>
+
+    <div class="item">
+      <div class="dual">
+        <span class="item-name" style="flex:1">Kleine Zonen</span>
+        <span class="price-col p1">45 €</span><span class="price-col p2">50 €</span>
+      </div>
+      <div class="zones"><span class="zone">Oberlippe</span><span class="zone">Kinn</span><span class="zone">Wangen</span><span class="zone">Ohren</span><span class="zone">Hals</span><span class="zone">Nacken</span><span class="zone">Finger</span><span class="zone">Zehen</span><span class="zone">Brustwarzenhof</span><span class="zone">Linea Alba</span></div>
+    </div>
+    <div class="item">
+      <div class="dual">
+        <span class="item-name" style="flex:1">Mittlere Zonen</span>
+        <span class="price-col p1">60 €</span><span class="price-col p2">70 €</span>
+      </div>
+      <div class="zones"><span class="zone">Achseln</span><span class="zone">Gesicht</span><span class="zone">Bikinizone</span><span class="zone">Gesäß</span><span class="zone">Hände</span><span class="zone">Füße</span><span class="zone">Unterarme</span><span class="zone">Oberarme</span><span class="zone">Bauch</span><span class="zone">Brust</span><span class="zone">Schultern</span></div>
+    </div>
+    <div class="item">
+      <div class="dual">
+        <span class="item-name" style="flex:1">Große Zonen</span>
+        <span class="price-col p1">100 €</span><span class="price-col p2">115 €</span>
+      </div>
+      <div class="zones"><span class="zone">Rücken oben</span><span class="zone">Rücken unten</span><span class="zone">Bauch &amp; Brust</span><span class="zone">Oberschenkel</span><span class="zone">Unterschenkel</span></div>
+    </div>
+    <div class="item">
+      <div class="dual">
+        <span class="item-name" style="flex:1">XL-Zonen</span>
+        <span class="price-col p1">140 €</span><span class="price-col p2">120 €</span>
+      </div>
+      <div class="zones"><span class="zone">Rücken komplett</span><span class="zone">Beine komplett</span><span class="zone">Arme komplett</span><span class="zone">Intim komplett + Pofalte</span></div>
+    </div>
+
+    <h3 style="margin-top:52px;color:var(--magenta-deep)">7er-Pakete</h3>
+    <p class="block-note">Für ein langanhaltendes Ergebnis empfehlen wir sieben Sitzungen.</p>
+    <div class="cards">
+      <div class="card"><div class="k">Kleine Zone</div><div class="v">299 €</div><div class="d">7 Sitzungen</div></div>
+      <div class="card"><div class="k">Mittlere Zone</div><div class="v">459 €</div><div class="d">7 Sitzungen</div></div>
+      <div class="card"><div class="k">Große Zone</div><div class="v">649 €</div><div class="d">7 Sitzungen</div></div>
+      <div class="card"><div class="k">XL-Zone</div><div class="v">899 €</div><div class="d">7 Sitzungen</div></div>
+    </div>
+
+    <h3 style="margin-top:52px;color:var(--magenta-deep)">Kombi-Pakete</h3>
+    <p class="block-note">Jeweils 5 Sitzungen.</p>
+    <div class="grid2">
+      <div class="item"><div class="item-top"><span class="item-name">Gesicht + Achseln</span><span class="leader"></span><span class="item-price">369 €</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Gesicht komplett</span><span class="leader"></span><span class="item-price">499 €</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Brazilian + Achseln</span><span class="leader"></span><span class="item-price">699 €</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Unterschenkel + Achseln</span><span class="leader"></span><span class="item-price">799 €</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Beine komplett + Brazilian + Achseln</span><span class="leader"></span><span class="item-price">1.299 €</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Ganzkörper</span><span class="leader"></span><span class="item-price">1.999 €</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WIMPERN & PMU ============ -->
+<section id="augen" class="reveal">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Augen &amp; Brauen</div>
+      <h2>Wimpern &amp; Permanent Make-up</h2>
+      <div class="rule"></div>
+    </div>
+
+    <div class="menu-block">
+      <h3>Wimpernverlängerung</h3>
+      <div class="dual-head"><span style="flex:1"></span><span>Neues Set</span><span>Auffüllen</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Classic</span><span class="price-col p1">90 €</span><span class="price-col p2">50 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Light Volume (2D)</span><span class="price-col p1">110 €</span><span class="price-col p2">70 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Hollywood Volume (3D)</span><span class="price-col p1">130 €</span><span class="price-col p2">90 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Glam Volume</span><span class="price-col p1">150 €</span><span class="price-col p2">110 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Mega Volume</span><span class="price-col p1">180 €</span><span class="price-col p2">120 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Express Lashes</span><span class="price-col p1">70 €</span><span class="price-col p2">—</span></div>
+    </div>
+
+    <div class="menu-block">
+      <h3>Wimpernlifting</h3>
+      <div class="grid2">
+        <div class="item"><div class="item-top"><span class="item-name">Wimpernlifting</span><span class="leader"></span><span class="item-price">55 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Augenbrauenlifting</span><span class="leader"></span><span class="item-price">55 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Farbe</span><span class="leader"></span><span class="item-price">25 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Wimpern färben</span><span class="leader"></span><span class="item-price">15 €</span></div></div>
+        <div class="item"><div class="item-top"><span class="item-name">Wimpern entfernen</span><span class="leader"></span><span class="item-price">15 €</span></div></div>
+      </div>
+    </div>
+
+    <div class="menu-block">
+      <h3>Permanent Make-up</h3>
+      <div class="dual-head"><span style="flex:1"></span><span>Erstbehandlung</span><span>Auffrischung</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Powder Brows</span><span class="price-col p1">250 €</span><span class="price-col p2">150 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Hairstrokes</span><span class="price-col p1">280 €</span><span class="price-col p2">180 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Kombi Brows</span><span class="price-col p1">250 €</span><span class="price-col p2">150 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Natural Shading</span><span class="price-col p1">250 €</span><span class="price-col p2">150 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Lippenkontur</span><span class="price-col p1">180 €</span><span class="price-col p2">150 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Aquarell Lips</span><span class="price-col p1">250 €</span><span class="price-col p2">180 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Wimpernkranz oben</span><span class="price-col p1">200 €</span><span class="price-col p2">170 €</span></div>
+      <div class="dual"><span class="item-name" style="flex:1">Wimpernkranz oben &amp; unten</span><span class="price-col p1">280 €</span><span class="price-col p2">200 €</span></div>
+      <p class="block-note" style="margin-top:20px">Wir korrigieren auch bestehendes Permanent Make-up. Sprechen Sie uns an — wir schauen es uns vorab gemeinsam an.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STUDENTENAKTION ============ -->
+<section class="offer reveal">
+  <div class="wrap">
+    <div class="offer-inner">
+      <div class="eyebrow">Montags im Studio</div>
+      <h2>15 % für Studentinnen<br>und Studenten</h2>
+      <p style="margin:0 auto;color:var(--ink-soft)">Zeigen Sie uns montags Ihren Studentenausweis und Sie erhalten 15 % auf Ihre Behandlung.</p>
+      <p class="fine">Ausgenommen: Diodenlaser-Haarentfernung, Maniküre und Pediküre. Nicht mit anderen Aktionen kombinierbar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÜBER UNS ============ -->
+<section class="reveal">
+  <div class="wrap about">
+    <img class="photo" src="images/studio-behandlungsraum.jpg" alt="Behandlungsraum im Kosmetikstudio Perlas Glow Aesthetic in Mainz" loading="lazy" width="1920" height="1080">
+    <div>
+      <div class="eyebrow">Über uns</div>
+      <h2 style="margin:12px 0 20px;color:var(--magenta-deep)">Perlas Glow Aesthetic – Ihre Adresse für Ästhetik und Beauty in Mainz</h2>
+
+      <p style="color:var(--ink-soft)">Ende 2025 wurde Perlas Glow Aesthetic in der Korbgasse 3 in 55116 Mainz eröffnet – mit einer klaren Vision: hochwertige ästhetische Behandlungen mit persönlicher Betreuung, Präzision und einem hohen Anspruch an Qualität zu verbinden.</p>
+      <p style="color:var(--ink-soft);margin-top:16px">Hinter Perlas Glow Aesthetic steht Janine, die Inhaberin des Studios. Sie hat über mehrere Jahre wertvolle Erfahrungen im Beauty- und Aesthetic-Bereich gesammelt und ihre Leidenschaft dabei immer weiter vertieft. Für sie geht es nicht darum, Behandlungen einfach durchzuführen, sondern die eigenen Techniken kontinuierlich weiterzuentwickeln und jedes Treatment zu perfektionieren.</p>
+      <p style="color:var(--ink-soft);margin-top:16px">Dabei legt Janine besonderen Wert auf Sorgfalt, Hygiene, Präzision und eine individuelle Beratung. Jede Behandlung wird auf die persönlichen Wünsche und Bedürfnisse der Kundinnen und Kunden abgestimmt – mit dem Ziel, natürliche und ästhetische Ergebnisse zu erzielen, bei denen man sich rundum wohlfühlt.</p>
+
+      <h3>Qualität durch Ausbildung und Weiterbildung</h3>
+      <p style="color:var(--ink-soft)">Um unseren hohen Qualitätsanspruch zu gewährleisten, verfügt Perlas Glow Aesthetic über verschiedene fachliche Zertifizierungen und Qualifikationen. Dazu gehört unter anderem die erforderliche NiSV-Zertifizierung für entsprechende Anwendungen sowie zusätzliche PMU-Zertifikate und weitere Weiterbildungen im Bereich Beauty und Ästhetik.</p>
+      <p style="color:var(--ink-soft);margin-top:16px">Da sich die Beauty- und Aesthetic-Branche ständig weiterentwickelt, ist für uns kontinuierliche Weiterbildung ein wichtiger Bestandteil unserer Arbeit. Neue Techniken, moderne Behandlungsmethoden und aktuelle Erkenntnisse werden regelmäßig verfolgt und in die Weiterentwicklung unseres Angebots einbezogen.</p>
+
+      <h3>Unsere Philosophie</h3>
+      <p style="color:var(--ink-soft)">Bei Perlas Glow Aesthetic stehen nicht nur die Behandlung und das Ergebnis im Mittelpunkt – sondern der Mensch dahinter.</p>
+      <p style="color:var(--ink-soft);margin-top:16px">Wir möchten, dass Sie sich bereits bei der Beratung verstanden, gut aufgehoben und professionell betreut fühlen. Unser Anspruch ist es, eine angenehme Atmosphäre zu schaffen, in der Qualität, Vertrauen und individuelle Wünsche miteinander verbunden werden.</p>
+      <p style="color:var(--ink-soft);margin-top:16px">Perlas Glow Aesthetic steht für Leidenschaft, Präzision und den Anspruch, sich jeden Tag weiterzuentwickeln.</p>
+      <p style="color:var(--ink-soft);margin-top:16px">Wir freuen uns darauf, Sie in unserem Studio in Mainz willkommen zu heißen.</p>
+
+      <p class="ai-note">Jede Behandlung beginnt bei uns mit einer KI-gestützten Hautanalyse. Sie zeigt uns Feuchtigkeit, Poren und Pigmentierung im Detail — und hilft uns, die passende Behandlung mit Ihnen auszuwählen. Eine medizinische Diagnose ersetzt sie nicht.</p>
+
+      <a class="btn btn-ghost" style="margin-top:28px" href="https://wa.me/4917622858119" target="_blank" rel="noopener">Beratungstermin anfragen</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEWERTUNGEN ============ -->
+<section class="reveal" style="background:var(--pearl)">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Kundinnen &amp; Kunden</div>
+      <h2>Was gesagt wird</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <p>Ich bin sehr zufrieden mit meiner Wimpernverlängerung bei Janine. Sie arbeitet professionell, sorgfältig und man fühlt sich während des Termins sehr wohl. Das Ergebnis sieht wunderschön und natürlich aus – genau so, wie ich es mir gewünscht habe. Ihr Studio ist außerdem sehr sauber, duftet angenehm und ist leicht zu finden.</p>
+        <div class="who">Sabine · Google</div>
+      </div>
+
+      <div class="quote">
+        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <p>Seit 3 Jahren gehe ich regelmäßig zur Wimpernverlängerung zu Janine […] und ich war von Anfang an immer sehr zufrieden mit dem Ergebnis. Auch ihre Arbeit ist immer sauber und sie lässt sich für jeden Kunden viel Zeit. Jedes Mal bekomme ich, egal wo ich bin, Komplimente wie schön meine Wimpern aussehen. Neulich habe ich auch mit der Laser-Haarentfernung angefangen. Die Behandlungen bei ihr sind jeden Cent wert!</p>
+        <div class="who">Denise · Google</div>
+      </div>
+
+      <div class="quote">
+        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <p>Fühle mich super wohl. Bei Behandlungen und meinen Wimpern wird sich viel Zeit gelassen und super korrekt gearbeitet, kann ich nur empfehlen.</p>
+        <div class="who">Astrid · Google</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KONTAKT ============ -->
+<section id="kontakt" class="contact reveal">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow">Kontakt</div>
+      <h2 style="margin-top:12px">Wir freuen uns auf Sie</h2>
+      <div class="info">
+        <div>
+          <div class="k">Adresse</div>
+          Korbgasse 3, 55116 Mainz
+        </div>
+        <div>
+          <div class="k">Öffnungszeiten</div>
+          Montag bis Samstag, 09:00–19:00 Uhr<br>Sonntag geschlossen
+        </div>
+        <div>
+          <div class="k">Telefon</div>
+          <a href="tel:+4917622858119">+49 176 22858119</a><br>
+          <a href="tel:+4961313201650">+49 6131 3201650</a>
+        </div>
+        <div>
+          <div class="k">E-Mail</div>
+          <a href="mailto:perlasglow@gmail.com">perlasglow@gmail.com</a>
+        </div>
+      </div>
+      <div class="cta-row" style="justify-content:flex-start;margin-top:32px">
+        <a class="btn btn-solid" href="https://wa.me/4917622858119" target="_blank" rel="noopener">Über WhatsApp schreiben</a>
+      </div>
+    </div>
+    <div>
+      <div class="map-shell" id="map-shell">
+        <div class="addr">Korbgasse 3<br>55116 Mainz</div>
+        <p class="note">Beim Laden der Karte werden Daten an Google übertragen. Details in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+        <button type="button" class="btn btn-ghost" id="map-load-btn">Karte laden</button>
+        <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Korbgasse+3+55116+Mainz" target="_blank" rel="noopener">In Google Maps öffnen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="social">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Perlas Glow Aesthetic auf Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Perlas Glow Aesthetic auf Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c2.67 0 2.99.01 4.04.06 2.67.12 3.92 1.4 4.05 4.05.05 1.05.06 1.37.06 4.04s-.01 2.99-.06 4.04c-.12 2.65-1.37 3.93-4.05 4.05-1.05.05-1.36.06-4.04.06s-2.99-.01-4.04-.06c-2.68-.12-3.93-1.4-4.05-4.05-.05-1.05-.06-1.37-.06-4.04s.02-2.99.06-4.04c.12-2.65 1.37-3.93 4.05-4.05 1.05-.05 1.37-.06 4.04-.06ZM12 0C9.28 0 8.94.01 7.87.06 4.1.23 2.23 2.1 2.06 5.86 2 6.94 2 7.28 2 10s.01 3.06.06 4.14c.17 3.75 2.04 5.63 5.8 5.8 1.08.05 1.42.06 4.14.06s3.06-.01 4.14-.06c3.75-.17 5.63-2.04 5.8-5.8.05-1.08.06-1.42.06-4.14s-.01-3.06-.06-4.14c-.17-3.75-2.04-5.62-5.8-5.8C15.06.01 14.72 0 12 0Zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84Zm0 10.16A4 4 0 1 1 12 8a4 4 0 0 1 0 8Zm6.41-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="Perlas Glow Aesthetic auf TikTok">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.3v13.6a3.1 3.1 0 1 1-2.2-2.97V9.3a6.3 6.3 0 1 0 5.5 6.24V8.35a8.1 8.1 0 0 0 4.9 1.65V6.7a4.85 4.85 0 0 1-4.9-4.7Z"/></svg>
+      </a>
+    </div>
+    <div class="links">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+    <small>© 2026 Perlas Glow Aesthetic · Korbgasse 3, 55116 Mainz</small>
+    <p class="legal">Alle Behandlungen sind kosmetische Anwendungen und dienen dem Wohlbefinden und dem Erscheinungsbild der Haut. Sie ersetzen keine ärztliche Beratung, Diagnose oder Behandlung. Preise verstehen sich pro Sitzung, inklusive Mehrwertsteuer. Änderungen vorbehalten.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BeautySalon",
+  "name":"Perlas Glow Aesthetic",
+  "image":"https://perlasglow-mainz.com/logo.png",
+  "url":"https://perlasglow-mainz.com",
+  "telephone":"+4917622858119",
+  "email":"perlasglow@gmail.com",
+  "priceRange":"€€",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Korbgasse 3",
+    "postalCode":"55116",
+    "addressLocality":"Mainz",
+    "addressRegion":"Rheinland-Pfalz",
+    "addressCountry":"DE"
+  },
+  "openingHoursSpecification":[{
+    "@type":"OpeningHoursSpecification",
+    "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens":"09:00","closes":"19:00"
+  }],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Gesichtsbehandlungen"},"priceCurrency":"EUR","price":"60"},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Microneedling"},"priceCurrency":"EUR","price":"155"},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Dauerhafte Haarentfernung Diodenlaser"},"priceCurrency":"EUR","price":"45"},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Permanent Make-up"},"priceCurrency":"EUR","price":"180"},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Wimpernverlängerung"},"priceCurrency":"EUR","price":"70"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+    return;
+  }
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); }
+    });
+  },{threshold:0.08});
+  document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});
+})();
+
+(function(){
+  var btn = document.getElementById('map-load-btn');
+  var shell = document.getElementById('map-shell');
+  if(!btn || !shell) return;
+  btn.addEventListener('click', function(){
+    var iframe = document.createElement('iframe');
+    iframe.className = 'map';
+    iframe.title = 'Standort Perlas Glow Aesthetic, Korbgasse 3, Mainz';
+    iframe.loading = 'lazy';
+    iframe.setAttribute('allowfullscreen', '');
+    iframe.src = 'https://www.google.com/maps?q=Korbgasse+3,+55116+Mainz&output=embed';
+    shell.replaceWith(iframe);
+  });
+})();
+</script>
+
+</body>
+</html>
